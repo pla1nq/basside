@@ -5,7 +5,7 @@
 	<meta charset="UTF-8" />
 	<meta
 		name="viewport"
-		content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+		content="width=device-width, initial-scale=1.0"
 	/>
 	<title>basside</title>
 	<link
@@ -67,11 +67,12 @@
 		content="#0e0e0e"
 	>
 
-  <script type="module" crossorigin src="/basside/assets/index-BfnsKdrd.js"></script>
-  <link rel="stylesheet" crossorigin href="/basside/assets/index-CEIc09Ee.css">
+  <script type="module" crossorigin src="/basside/assets/index-CHFxBG6x.js"></script>
+  <link rel="stylesheet" crossorigin href="/basside/assets/index-CA-z7SQx.css">
 </head>
 
 <body>
+
 	<header class="header">
 		<div class="container">
 			<div class="header__inner">
@@ -118,7 +119,7 @@
 									height="20"
 									class="actions__link-icon"
 								>
-									<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#instagram"></use>
+									<use xlink:href="icons/sprites.svg#instagram"></use>
 								</svg>
 							</a>
 						</li>
@@ -135,7 +136,7 @@
 									height="20"
 									class="actions__link-icon"
 								>
-									<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#gmail"></use>
+									<use xlink:href="icons/sprites.svg#gmail"></use>
 								</svg>
 							</a>
 						</li>
@@ -152,7 +153,7 @@
 									height="20"
 									class="actions__link-icon"
 								>
-									<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#telegram"></use>
+									<use xlink:href="icons/sprites.svg#telegram"></use>
 								</svg>
 							</a>
 						</li>
@@ -240,7 +241,7 @@
 					</div>
 				</header>
 				<div class="section__body about__content">
-					<div class="container">
+					<div class="section__body-inner container">
 						<div class="about__content-text">
 							<p>
 								Hi, I'm Arik Andersson - a freelancer specializing in premium web design, development, and SEO services.
@@ -257,47 +258,156 @@
 		<section
 			class="section works"
 			id="works"
+			aria-labelledby="works-title"
 		>
-			<div class="section__inner">
+			<div class="section__inner works__inner">
 				<header class="section__header">
 					<div class="section__header-inner container">
 						<h2
 							class="section__title works__title"
+							id="works-title"
 							data-js-animate
 						>
 							Selected <span>Work</span>
 						</h2>
 					</div>
 				</header>
-				<div class="section__body works__content tabs none">
-					<div class="tabs__inner">
-						<ul class="tabs__list">
-							<li class="tabs__item">
-								<button class="tabs__button btn btn--tab">
-									Full Stories
-								</button>
-							</li>
-							<li class="tabs__item">
-								<button class="tabs__button btn btn--tab">
-									Highlights
-								</button>
-							</li>
-							<li class="tabs__item">
-								<button class="tabs__button btn btn--tab">
-									Reals
-								</button>
-							</li>
-							<li class="tabs__item">
-								<button class="tabs__button btn btn--tab">
-									Teaser
-								</button>
-							</li>
-							<li class="tabs__item">
-								<button class="tabs__button btn btn--tab">
-									Love Stories
-								</button>
-							</li>
-						</ul>
+
+				<div
+					class="section__body works__body tabs"
+					data-js-tabs
+				>
+					<h3 class="visually-hidden">
+						Works category
+					</h3>
+					<header class="tabs__header">
+						<div class="tabs__header-inner container">
+							<div
+								class="tabs__buttons "
+								role="tablist"
+								aria-labelledby="works-category-title"
+							>
+								<ul class="tabs__buttons-list">
+									<li class="tabs__buttons-item">
+										<button
+											class="tabs__button btn btn--tab is-active"
+											id="tab-1"
+											type="button"
+											role="tab"
+											aria-controls="tabpanel-1"
+											data-js-tabs-button
+											aria-selected="true"
+										>
+											Full Stories
+										</button>
+									</li>
+									<li class="tabs__buttons-item">
+										<button
+											class="tabs__button btn btn--tab"
+											id="tab-2"
+											type="button"
+											role="tab"
+											aria-controls="tabpanel-2"
+											data-js-tabs-button
+											aria-selected="false"
+											tabindex="-1"
+										>
+											Highlights
+										</button>
+									</li>
+									<li class="tabs__buttons-item">
+										<button
+											class="tabs__button btn btn--tab"
+											id="tab-3"
+											type="button"
+											role="tab"
+											aria-controls="tabpanel-3"
+											data-js-tabs-button
+											aria-selected="false"
+											tabindex="-1"
+										>
+											Reals
+										</button>
+									</li>
+									<li class="tabs__buttons-item">
+										<button
+											class="tabs__button btn btn--tab"
+											id="tab-4"
+											type="button"
+											role="tab"
+											aria-controls="tabpanel-4"
+											data-js-tabs-button
+											aria-selected="false"
+											tabindex="-1"
+										>
+											Teaser
+										</button>
+									</li>
+									<li class="tabs__buttons-item">
+										<button
+											class="tabs__button btn btn--tab"
+											id="tab-5"
+											type="button"
+											role="tab"
+											aria-controls="tabpanel-5"
+											data-js-tabs-button
+											aria-selected="false"
+											tabindex="-1"
+										>
+											Love Stories
+										</button>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</header>
+
+					<div class="tabs__body container">
+						<div
+							class="tabs__content is-active "
+							id="tabpanel-1"
+							aria-labelledby="tab-1"
+							tabindex="0"
+							data-js-tabs-content
+						>
+							<ul class="tabs__content-list"></ul>
+						</div>
+						<div
+							class="tabs__content"
+							id="tabpanel-2"
+							aria-labelledby="tab-2"
+							tabindex="0"
+							data-js-tabs-content
+						>
+							<ul class="tabs__content-list"></ul>
+						</div>
+						<div
+							class="tabs__content"
+							id="tabpanel-3"
+							aria-labelledby="tab-3"
+							tabindex="0"
+							data-js-tabs-content
+						>
+							<ul class="tabs__content-list"></ul>
+						</div>
+						<div
+							class="tabs__content"
+							id="tabpanel-4"
+							aria-labelledby="tab-4"
+							tabindex="0"
+							data-js-tabs-content
+						>
+							<ul class="tabs__content-list"></ul>
+						</div>
+						<div
+							class="tabs__content"
+							id="tabpanel-5"
+							aria-labelledby="tab-5"
+							tabindex="0"
+							data-js-tabs-content
+						>
+							<ul class="tabs__content-list"></ul>
+						</div>
 					</div>
 				</div>
 			</div>
@@ -329,7 +439,7 @@
 								height="20"
 								class="actions__link-icon"
 							>
-								<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#instagram"></use>
+								<use xlink:href="icons/sprites.svg#instagram"></use>
 							</svg>
 						</a>
 					</li>
@@ -346,7 +456,7 @@
 								height="20"
 								class="actions__link-icon"
 							>
-								<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#gmail"></use>
+								<use xlink:href="icons/sprites.svg#gmail"></use>
 							</svg>
 						</a>
 					</li>
@@ -363,7 +473,7 @@
 								height="20"
 								class="actions__link-icon"
 							>
-								<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#telegram"></use>
+								<use xlink:href="icons/sprites.svg#telegram"></use>
 							</svg>
 						</a>
 					</li>
@@ -390,10 +500,11 @@
 				width="30"
 				height="30"
 			>
-				<use xlink:href="/basside/assets/sprites-rcY-jnDp.svg#arrowUp"></use>
+				<use xlink:href="icons/sprites.svg#arrowUp"></use>
 			</svg>
 		</button>
 	</div>
+
 </body>
 
 </html>
