@@ -34,3 +34,4 @@
               </figure>
             </article>
           `,d.appendChild(l);const g=l.querySelector(".work-card");g.addEventListener("click",()=>o(s.videoId)),setTimeout(()=>{g.classList.remove("is-hidden"),g.classList.add("is-visible")},c*100)}),r.remove()})}a[n].classList.contains("is-active")||t.classList.add("is-hidden")}),a.forEach((t,n)=>{t.setAttribute("type","button"),t.addEventListener("click",d=>{d.preventDefault(),a.forEach(u=>u.classList.remove("is-active")),t.classList.add("is-active"),i.forEach(u=>u.classList.add("is-hidden")),i[n].classList.remove("is-hidden")})})}y().then(()=>{_(),E(),w(),k(),X()});
+//# sourceMappingURL=index-CHFxBG6x.js.map
